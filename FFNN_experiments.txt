@@ -1,0 +1,162 @@
+===FEEDFORWARD NEURAL NETWORK EXPERIMENTS===
+=============================================
+EXPERIMENT 1
+2 Hidden layers (128 and 64 nodes)
+
+With duplicates in data
+- Accuracy: 98.510%
+- Precision: 98.564%
+- Recall: 98.510%
+- Micro F1: 98.510%
+- Macro F1: 91.848%
+
+Without duplicates in data
+- Accuracy: 80.846%
+- Precision: 95.016%
+- Recall: 80.846%
+- Micro F1: 80.846%
+- Macro F1: 27.754%
+=============================================
+EXPERIMENT 2
+2 Hidden layers (64 and 32 nodes)
+
+With duplicates in data
+- Accuracy: 98.719%
+- Precision: 98.810%
+- Recall: 98.719%
+- Micro F1: 98.719%
+- Macro F1: 93.517%
+
+Without duplicates in data
+- Accuracy: 77.363%
+- Precision: 95.113%
+- Recall: 77.363%
+- Micro F1: 77.363%
+- Macro F1: 17.859%
+=============================================
+EXPERIMENT 3
+2 Hidden layers (256 and 64 nodes)
+
+With duplicates in data
+Accuracy: 98.641%
+Precision: 98.767%
+Recall: 98.641%
+Micro F1: 98.641%
+Macro F1: 91.090%
+
+Without duplicates in data
+Accuracy: 82.711%
+Precision: 94.099%
+Recall: 82.711%
+Micro F1: 82.711%
+Macro F1: 34.706%
+
+=============================================
+EXPERIMENT 4
+2 Hidden layers (128 and 32 nodes)
+
+With duplicates in data
+Accuracy: 98.772%
+Precision: 98.864%
+Recall: 98.772%
+Micro F1: 98.772%
+Macro F1: 91.330%
+
+Without duplicates in data
+Accuracy: 77.985%
+Precision: 95.515%
+Recall: 77.985%
+Micro F1: 77.985%
+Macro F1: 18.417%
+
+=============================================
+EXPERIMENT 5
+2 Hidden layers (256 and 32 nodes)
+
+With duplicates in data
+Accuracy: 98.536%
+Precision: 98.643%
+Recall: 98.536%
+Micro F1: 98.536%
+Macro F1: 91.232%
+
+Without duplicates in data
+Accuracy: 81.095%
+Precision: 94.124%
+Recall: 81.095%
+Micro F1: 81.095%
+Macro F1: 30.711%
+
+=============================================
+EXPERIMENT 5
+1 Hidden layer (32 nodes)
+
+With duplicates in data
+Accuracy: 98.693%
+Precision: 98.782%
+Recall: 98.693%
+Micro F1: 98.693%
+Macro F1: 91.429%
+
+Without duplicates in data
+Accuracy: 70.398%
+Precision: 95.642%
+Recall: 70.398%
+Micro F1: 70.398%
+Macro F1: 12.993%
+
+=============================================
+EXPERIMENT 6
+1 Hidden layer (64 nodes)
+
+With duplicates in data
+Accuracy: 98.693%
+Precision: 98.796%
+Recall: 98.693%
+Micro F1: 98.693%
+Macro F1: 91.750%
+
+Without duplicates in data
+Accuracy: 76.866%
+Precision: 94.826%
+Recall: 76.866%
+Micro F1: 76.866%
+Macro F1: 18.514%
+
+=============================================
+EXPERIMENT 7
+1 Hidden layer (128 nodes)
+
+With duplicates in data
+Accuracy: 98.745%
+Precision: 98.873%
+Recall: 98.745%
+Micro F1: 98.745%
+Macro F1: 92.007%
+
+Without duplicates in data
+Accuracy: 78.607%
+Precision: 94.382%
+Recall: 78.607%
+Micro F1: 78.607%
+Macro F1: 24.240%
+
+=============================================
+EXPERIMENT 8
+1 Hidden layer (256 nodes)
+
+With duplicates in data
+Accuracy: 98.693%
+Precision: 98.820%
+Recall: 98.693%
+Micro F1: 98.693%
+Macro F1: 91.883%
+
+Without duplicates in data
+Accuracy: 80.721%
+Precision: 94.108%
+Recall: 80.721%
+Micro F1: 80.721%
+Macro F1: 29.887%
+
+=============================================
