@@ -1,6 +1,6 @@
-# INFOMAIR Lab Assignment
+# Lab Assignment
 
-## Group B4
+## Group 00
 
 > Sander Wernet, Co-Author A, Co-Author B & Co-Author C
 
